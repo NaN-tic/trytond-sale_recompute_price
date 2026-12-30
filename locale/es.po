@@ -65,3 +65,11 @@ msgstr "Recalcular"
 msgctxt "wizard_button:sale.recompute_price,start,end:"
 msgid "Cancel"
 msgstr "Cancelar"
+
+msgctxt "model:ir.model.button,string:recompute_price_button_id_button"
+msgid "Recompute Price"
+msgstr "Recalcular el precio"
+
+msgctxt "model:sale.recompute_price.start,string:"
+msgid "Sale Recompute Price Start"
+msgstr "Inicio del recálculo del precio de venta"
